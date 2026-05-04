@@ -1,0 +1,14 @@
+body {
+background-color: #2d2d2d !important;	
+color: #e7e9eb !important;
+}
+
+body * {
+background-color: #2d2d2d !important;	
+color: #e7e9eb !important;
+text-shadow: unset !important;
+}
+
+a {
+color: #48b8e5 !important;
+}

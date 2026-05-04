@@ -1,0 +1,22 @@
+{
+
+  "manifest_version": 2,
+  "name": "Darken",
+  "version": "1.0",
+
+  "description": "Customizable dark mode",
+
+  "icons": {
+    "48": "icons/placeholder.png"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.hl7.org/*"],
+      "css": ["darken.css"],
+      "js": ["darken.js"],
+	  "run_at": "document_start"
+    }
+  ],
+  "permissions": []
+}
