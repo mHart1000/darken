@@ -1,6 +1,10 @@
 html {
-background-color: #fff !important;
+background-color: #eae7ed !important;
 filter: invert(1) hue-rotate(180deg);
+}
+
+body {
+background-color: #eae7ed !important;
 }
 
 /* Re-invert media so images/videos render with their real colors */
