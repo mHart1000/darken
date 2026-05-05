@@ -1,14 +1,16 @@
-body {
-background-color: #2d2d2d !important;	
-color: #e7e9eb !important;
+html {
+background-color: #fff !important;
+filter: invert(1) hue-rotate(180deg);
 }
 
-body * {
-background-color: #2d2d2d !important;	
-color: #e7e9eb !important;
-text-shadow: unset !important;
-}
-
-a {
-color: #48b8e5 !important;
+/* Re-invert media so images/videos render with their real colors */
+img,
+video,
+iframe,
+picture,
+embed,
+object,
+canvas,
+[style*="background-image"] {
+filter: invert(1) hue-rotate(180deg);
 }

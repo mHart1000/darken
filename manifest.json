@@ -12,7 +12,7 @@
 
   "content_scripts": [
     {
-      "matches": ["*://*.hl7.org/*"],
+      "matches": ["*://*.hl7.org/*","*://*.udemy.com/*"],
       "css": ["darken.css"],
       "js": ["darken.js"],
 	  "run_at": "document_start"
