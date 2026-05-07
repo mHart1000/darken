@@ -1,8 +1,7 @@
 {
-
   "manifest_version": 2,
   "name": "Darken",
-  "version": "1.0",
+  "version": "1.1",
 
   "description": "Customizable dark mode",
 
@@ -10,13 +9,18 @@
     "48": "icons/placeholder.png"
   },
 
-  "content_scripts": [
-    {
-      "matches": ["*://*.hl7.org/*","*://*.udemy.com/*"],
-      "css": ["darken.css"],
-      "js": ["darken.js"],
-	  "run_at": "document_start"
-    }
-  ],
-  "permissions": []
+  "browser_action": {
+    "default_icon": "icons/placeholder.png",
+    "default_title": "Darken",
+    "default_popup": "popup.html"
+  },
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "permissions": [
+    "<all_urls>",
+    "storage"
+  ]
 }
